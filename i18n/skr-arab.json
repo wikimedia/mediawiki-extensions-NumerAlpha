@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"numeralpha-desc": "ودھدے عدد، حرف اتے رومن عدد شامل کرݨ دے طریقے ݙیندا ہے",
+	"ext-numeralpha-list-type-numeral": "عددی",
+	"ext-numeralpha-list-type-alpha": "حروف تہجی",
+	"ext-numeralpha-list-type-roman": "رومن",
+	"ext-numeralpha-list-type-label": "قسم",
+	"ext-numeralpha-list-set-label": "سیٹ",
+	"ext-numeralpha-list-pad-length": "پیڈ لمبائی",
+	"ext-numeralpha-list-pad-char": "پیڈ حرف",
+	"ext-numeralpha-list-prefix": "سابقہ",
+	"ext-numeralpha-list-suffix": "پچھاڑ",
+	"ext-numeralpha-list-level-label": "درجہ",
+	"ext-numeralpha-list-level-prefix-label": "درجے دا اڳاڑ",
+	"ext-numeralpha-list-format-label": "شکل",
+	"ext-numeralpha-list-format-standard": "معیاری",
+	"ext-numeralpha-list-format-outline": "خاکہ"
+}
