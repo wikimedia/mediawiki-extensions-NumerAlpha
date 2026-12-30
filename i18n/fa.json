@@ -4,10 +4,13 @@
 			"Armin1392",
 			"Darafsh",
 			"Jeeputer",
+			"LProfo",
 			"Reza1615"
 		]
 	},
 	"numeralpha-desc": "روش‌هایی را برای افزودن شماره‌ها، حروف یا ارقام رومی افزایشی ارائه می‌دهد",
 	"ext-numeralpha-list-set-label": "مجموعه",
+	"ext-numeralpha-list-prefix": "پیشوند",
+	"ext-numeralpha-list-level-prefix-label": "پیشوند سطح",
 	"ext-numeralpha-list-format-standard": "استاندارد"
 }
